@@ -1,0 +1,66 @@
+/* UpdateComplaint.css */
+
+.update-complaint {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.update-complaint h2 {
+    text-align: center;
+}
+
+.update-complaint form {
+    display: flex;
+    flex-direction: column;
+}
+
+.update-complaint form div {
+    margin-bottom: 15px;
+}
+
+.update-complaint form label {
+    font-weight: bold;
+}
+
+.update-complaint form input,
+.update-complaint form textarea,
+.update-complaint form select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.update-complaint form button {
+    padding: 10px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.update-complaint form button:hover {
+    background-color: #45a049;
+}
+
+.back-button {
+    padding: 10px;
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.back-button:hover {
+    background-color: #e53935;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}

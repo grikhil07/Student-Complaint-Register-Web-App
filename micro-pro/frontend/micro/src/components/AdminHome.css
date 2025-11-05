@@ -1,0 +1,40 @@
+/* AdminHome.css */
+
+/* Styling for the Admin Dashboard */
+.admin-home-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #f4f4f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center; /* Centering content */
+}
+
+.admin-home h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center; /* Ensure the heading is centered */
+}
+
+/* Admin options container */
+.admin-options {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.complaints-btn {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.complaints-btn:hover {
+    background-color: #45a049;
+}

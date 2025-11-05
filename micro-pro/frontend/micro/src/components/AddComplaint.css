@@ -1,0 +1,45 @@
+/* AddComplaint.css */
+
+.add-complaint {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.add-complaint h2 {
+    text-align: center;
+}
+
+.add-complaint form {
+    display: flex;
+    flex-direction: column;
+}
+
+.add-complaint form div {
+    margin-bottom: 15px;
+}
+
+.add-complaint form label {
+    font-weight: bold;
+}
+
+.add-complaint form input,
+.add-complaint form textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.add-complaint form button {
+    padding: 10px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-complaint form button:hover {
+    background-color: #45a049;
+}

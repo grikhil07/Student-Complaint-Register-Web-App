@@ -1,0 +1,132 @@
+/* Styling for the View Complaints page */
+.view-complaints {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.view-complaints h2 {
+    text-align: center;
+    color: #333;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* Error message styling */
+.view-complaints .error {
+    color: red;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Styling for the table */
+.view-complaints table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.view-complaints table th,
+.view-complaints table td {
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+/* Header styling */
+.view-complaints table th {
+    background-color: #4caf50; /* Green background */
+    color: white;
+    font-size: 18px;
+}
+
+/* Data row styling */
+.view-complaints table td {
+    font-size: 16px;
+}
+
+/* Status color coding for Verified */
+.view-complaints .verified {
+    background-color: #4caf50; /* Green */
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.view-complaints .pending {
+    background-color: #ff9800; /* Orange */
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+/* Styling for the Update and Delete buttons */
+.update-btn, .delete-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.update-btn {
+    background-color: #4caf50; /* Green */
+    color: white;
+}
+
+.update-btn:hover {
+    background-color: #388e3c; /* Darker Green */
+}
+
+.delete-btn {
+    background-color: #f44336; /* Red */
+    color: white;
+    margin-left: 10px;
+}
+
+.delete-btn:hover {
+    background-color: #d32f2f; /* Darker Red */
+}
+
+/* Back to Dashboard button */
+.hidden-button {
+    display: block;
+    width: 100%;
+    padding: 10px 20px;
+    background-color: #2196f3; /* Blue */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.hidden-button:hover {
+    background-color: #1976d2; /* Darker Blue */
+}
+
+/* Responsive Design for small screens */
+@media (max-width: 768px) {
+    /* Adjust table and buttons for smaller screens */
+    .view-complaints table th,
+    .view-complaints table td {
+        font-size: 14px; /* Smaller font for mobile */
+        padding: 10px 15px; /* Adjust padding for mobile */
+    }
+
+    .update-btn, .delete-btn, .hidden-button {
+        font-size: 14px; /* Smaller buttons on mobile */
+        padding: 8px 12px;
+    }
+}

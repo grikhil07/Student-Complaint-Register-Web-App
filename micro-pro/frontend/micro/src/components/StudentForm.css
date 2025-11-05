@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 30px 40px; /* Increased padding for a spacious look */
+    border-radius: 10px; /* Slightly rounded corners */
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); /* Slightly stronger shadow */
+    width: 100%;
+    max-width: 500px; /* Increased max width for a larger form */
+    text-align: left;
+}
+
+form h2 {
+    text-align: center;
+    margin-bottom: 25px; /* Increased spacing below the title */
+    color: #333333;
+    font-size: 24px; /* Larger title font */
+}
+
+form label {
+    display: block;
+    margin-bottom: 10px; /* Increased spacing for clarity */
+    color: #555555;
+    font-weight: bold;
+    font-size: 14px; /* Slightly larger label font */
+}
+
+form input {
+    width: 100%;
+    padding: 12px; /* Increased padding for more comfortable input fields */
+    margin-bottom: 20px; /* Larger spacing between fields */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+form button {
+    width: 100%;
+    padding: 12px; /* Increased button padding for better usability */
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px; /* Slightly larger button font */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+
+.login-redirect-button {
+    margin-top: 10px;
+    width: 100%;
+    padding: 12px; /* Increased padding for better alignment */
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px; /* Match button font size */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-redirect-button:hover {
+    background-color: #0056b3;
+}

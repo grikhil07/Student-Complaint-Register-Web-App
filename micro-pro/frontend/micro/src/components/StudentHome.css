@@ -1,0 +1,30 @@
+.student-home {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.student-home h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.student-home-options {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.option-button {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.option-button:hover {
+    background-color: #45a049;
+}

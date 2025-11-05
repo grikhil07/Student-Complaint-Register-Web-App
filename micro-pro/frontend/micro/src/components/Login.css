@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 30px 40px; /* Increased padding for a spacious look */
+    border-radius: 8px;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); /* Slightly deeper shadow for emphasis */
+    width: 100%;
+    max-width: 500px; /* Increased max width */
+    text-align: left;
+}
+
+form h2 {
+    text-align: center;
+    margin-bottom: 25px; /* Increased spacing for a balanced look */
+    color: #333333;
+    font-size: 24px; /* Larger title font */
+}
+
+form label {
+    display: block;
+    margin-bottom: 10px; /* Increased spacing for clarity */
+    color: #555555;
+    font-weight: bold;
+    font-size: 14px; /* Slightly larger font for labels */
+}
+
+form input, form select {
+    width: 100%;
+    padding: 12px; /* Slightly larger padding for better usability */
+    margin-bottom: 20px; /* Increased spacing between inputs */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+form button {
+    width: 100%;
+    padding: 12px; /* Increased button size for better clickability */
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px; /* Larger button font */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #45a049;
+}

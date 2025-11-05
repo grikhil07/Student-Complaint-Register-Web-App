@@ -1,0 +1,90 @@
+/* Styling for the Verified Complaints page */
+.verified-complaints {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #f4f4f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.verified-complaints h2 {
+    text-align: center;
+    color: #333;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* Error message styling */
+.verified-complaints .error {
+    color: red;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Styling for the table */
+.verified-complaints table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.verified-complaints table th,
+.verified-complaints table td {
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+/* Header styling */
+.verified-complaints table th {
+    background-color: #4caf50; /* Green background */
+    color: white;
+    font-size: 18px;
+}
+
+/* Data row styling */
+.verified-complaints table td {
+    font-size: 16px;
+}
+
+/* Status color coding for Verified */
+.status-verified {
+    background-color: #4caf50; /* Green */
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+/* Styling for the unverify button */
+.unverify-btn {
+    padding: 10px 20px;
+    background-color: #f44336; /* Red */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.unverify-btn:hover {
+    background-color: #d32f2f; /* Darker red */
+}
+
+/* Responsive Design for small screens */
+@media (max-width: 768px) {
+    /* Adjust table and buttons for smaller screens */
+    .verified-complaints table th,
+    .verified-complaints table td {
+        font-size: 14px; /* Smaller font for mobile */
+        padding: 10px 15px; /* Adjust padding for mobile */
+    }
+
+    button {
+        font-size: 14px; /* Smaller buttons on mobile */
+        padding: 8px 12px;
+    }
+}
